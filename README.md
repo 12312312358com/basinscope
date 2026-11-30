@@ -2,7 +2,7 @@
 
 SOPRAS is an open-source, configurable Flask software system for multi-source public-opinion analysis and risk screening. Its Yellow River Basin reference configuration demonstrates the workflow using ecological governance, cultural tourism, and healthcare disputes.
 
-## [Live Demo: SOPRAS Online System →](https://basinscope.longshanhq.com)
+## [https://basinscope.longshanhq.com](https://basinscope.longshanhq.com)
 
 ## Overview
 
